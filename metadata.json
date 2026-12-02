@@ -1,0 +1,6 @@
+{
+  "name": "Demo Accounts Prime",
+  "description": "Tally Prime-inspired desktop accounting, GST compliance, and inventory management system with client-server PostgreSQL architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
